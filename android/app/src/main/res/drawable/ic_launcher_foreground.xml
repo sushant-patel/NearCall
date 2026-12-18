@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground (108dp canvas, safe zone = centre 66dp): a white video camera with two "signal" arcs. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+  <!-- camera body -->
+  <path android:fillColor="#FFFFFF"
+      android:pathData="M34,42 h28 a6,6 0 0 1 6,6 v12 a6,6 0 0 1 -6,6 h-28 a6,6 0 0 1 -6,-6 v-12 a6,6 0 0 1 6,-6 z" />
+  <!-- lens / viewfinder -->
+  <path android:fillColor="#FFFFFF" android:pathData="M70,50 L82,43 L82,65 L70,58 Z" />
+  <!-- nearby "signal" arcs above the camera -->
+  <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+      android:pathData="M44,35 a10,10 0 0 1 14,0" />
+  <path android:strokeColor="#CCFFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+      android:pathData="M39,30 a17,17 0 0 1 24,0" />
+</vector>
