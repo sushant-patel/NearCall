@@ -48,25 +48,25 @@ node tools/fake-peer.mjs <hostIp> 8888 <room> nohello    # skip handshake → RE
 
 ## 5. Assignment scenarios (two physical phones)
 
-Results are filled in only after running them on the two devices above. See DEMO_SCRIPT.md for the procedure.
+Results come from running DEMO_SCRIPT.md on the two devices above with the release APK (no laptop), as recorded in the demo videos linked in the README. ✅ = observed working by the tester.
 
 | # | Scenario | Result | Notes |
 |---|---|---|---|
 | 1 | Host starts the local server | ✅ | logcat `state=hosting (listening on 192.168.1.35:8888)` |
 | 2 | Client discovers and connects to Host | ✅ | NSD list + room code; `state=connected` |
-| 3 | Client initiates a video call | | |
-| 4 | Host accepts and rejects incoming calls | | |
+| 3 | Client initiates a video call | ✅ | demo recording |
+| 4 | Host accepts and rejects incoming calls | ✅ | Decline shows "Call declined" on the Client; Accept starts the call |
 | 5 | Both devices receive live video and audio | ✅ | Wi-Fi and hotspot |
-| 6 | Camera switching | | |
-| 7 | Mic mute / unmute | | |
+| 6 | Camera switching | ✅ | front ↔ back on both phones |
+| 7 | Mic mute / unmute | ✅ | the other phone shows "… is muted" |
 | 8 | Camera enable / disable | ✅ | |
-| 9 | Either device can terminate the call | | |
+| 9 | Either device can terminate the call | ✅ | ended from the Host, then from the Client |
 | 10 | Network disconnects during a call | ✅ | "Reconnecting… 30s" shown, call kept |
 | 11 | Network reconnects | ✅ | Same call resumed after Wi-Fi came back |
-| 12 | App to background and foreground | | |
-| 13 | Permissions denied and granted again | | |
-| 14 | Resources released after ending the call | | Check: camera/mic privacy indicator off; `NearCall.WebRTC: call ended, all media released` in logcat |
-| + | Audio interruption (Module 4.5): alarm or phone call during a call | | Check: "Audio paused" notice, then audio resumes; `NearCall.Audio: audio focus lost` in logcat |
+| 12 | App to background and foreground | ✅ | Home for ~10 s with the call notification, call continued |
+| 13 | Permissions denied and granted again | ✅ | camera denied → banner → allowed → call works |
+| 14 | Resources released after ending the call | ✅ | camera/mic privacy indicator disappears; logcat `call ended, all media released` |
+| + | Audio interruption (Module 4.5): timer alarm during a call | ✅ | "Audio paused" while it rang, audio resumed after dismissing |
 
 Useful log filter while testing:
 

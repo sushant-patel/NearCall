@@ -9,6 +9,11 @@ No internet, no cloud, no STUN/TURN, no external server: one phone **hosts** a t
 - **Signaling:** raw TCP, newline-delimited JSON, served by the Host phone
 - **Discovery:** Android NSD (mDNS / DNS-SD), with manual IP entry as a fallback
 
+## Demo
+
+- [Live demo: both phones filmed during a call](https://drive.google.com/file/d/1AVv7fgvo0J76SHeDiAX4RibPiL0n_j8o/view?usp=sharing)
+- [Screen recordings of both phones, side by side](https://drive.google.com/file/d/1hG_4s8iNCRHBaB_te1w1YYCXOXbvDkbk/view?usp=sharing)
+
 ## How it works (one minute)
 
 ```
@@ -46,7 +51,7 @@ Building from source: see [docs/SETUP.md](docs/SETUP.md).
 | 4 | Architecture and signaling flow diagram | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (diagrams; PNGs in [docs/diagrams/](docs/diagrams/)), [docs/SIGNALING.md](docs/SIGNALING.md) |
 | 5 | List of dependencies | [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) |
 | 6 | APK for testing | the GitHub Release of this repository: `NearCall-release.apk` |
-| 7 | Screen recording of a two-device call | *link added after recording* |
+| 7 | Screen recording of a two-device call | [Live demo (both phones filmed)](https://drive.google.com/file/d/1AVv7fgvo0J76SHeDiAX4RibPiL0n_j8o/view?usp=sharing) · [Screen recordings of both phones, side by side](https://drive.google.com/file/d/1hG_4s8iNCRHBaB_te1w1YYCXOXbvDkbk/view?usp=sharing) |
 | 8 | Connection handling and lifecycle management | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): Connection handling, Resource management, Lifecycle, Audio interruptions |
 | 9 | Known limitations and unresolved issues | [docs/LIMITATIONS.md](docs/LIMITATIONS.md) |
 | + | Test results on two physical phones | [docs/TESTING.md](docs/TESTING.md) |
